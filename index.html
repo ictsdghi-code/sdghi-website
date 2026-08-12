@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saint Dominic General Hospital, Inc.</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+        <img src="logo.jpg" alt="Saint Dominic General Hospital Logo" class="hospital-logo">
+
+        <div class="header-text">
+            <h1>Saint Dominic General Hospital, Inc.</h1>
+            <p>Baloc, AH-26, Santo Domingo, Nueva Ecija</p>
+            <em>"Kaagapay Mo Sa Tamang Kalusugan"</em>
+        </div>
+    </header>
+
+
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="#home">Home</a>
+            <a href="#about">About Us</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+
+        </div>
+
+    </nav>
+
+
+    <!-- HOME -->
+    <section id="home" class="hero">
+
+        <h2>Welcome to Saint Dominic General Hospital, Inc.</h2>
+
+        <p>
+            Providing quality healthcare services to our community.
+        </p>
+
+        <button onclick="showMessage()">Learn More</button>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section id="about" class="section">
+
+        <h2>About Us</h2>
+
+        <p>
+            Saint Dominic General Hospital, Inc. is committed to providing
+            quality healthcare services and ensuring the safety and well-being
+            of every patient.
+        </p>
+
+    </section>
+
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+
+        <h2>Our Services</h2>
+
+        <div class="services-container">
+
+            <div class="service-card">
+                <h3>Emergency Services</h3>
+                <p>24/7 emergency medical assistance.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Laboratory</h3>
+                <p>Reliable laboratory and diagnostic services.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Radiology</h3>
+                <p>Modern diagnostic imaging services.</p>
+            </div>
+
+            <div class="service-card">
+                <h3>Outpatient Services</h3>
+                <p>Quality medical consultation and treatment.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section id="contact" class="section">
+
+        <h2>Contact Us</h2>
+
+        <p>
+            Saint Dominic General Hospital, Inc.<br>
+            Baloc, AH-26, Santo Domingo, Nueva Ecija
+        </p>
+
+        <p>
+            For inquiries, please contact the hospital.
+        </p>
+		
+		<!-- CONTACT -->
+<section id="contact" class="contact-section">
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h2>Contact Us</h2>
+
+            <p>
+                We are here to assist you. Please fill out the form
+                and send us your inquiry.
+            </p>
+
+            <div class="contact-details">
+
+                <p>
+                    <strong>Hospital:</strong><br>
+                    Saint Dominic General Hospital, Inc.
+                </p>
+
+                <p>
+                    <strong>Address:</strong><br>
+                    Baloc, AH-26, Santo Domingo, Nueva Ecija
+                </p>
+
+                <p>
+                    <strong>Department:</strong><br>
+                    ICT Department
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- CONTACT FORM -->
+
+        <div class="contact-form">
+
+            <form id="contactForm">
+
+                <div class="form-group">
+
+                    <label for="name">
+                        Full Name
+                    </label>
+
+                    <input
+                        type="text"
+                        id="name"
+                        name="name"
+                        placeholder="Enter your full name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="email">
+                        Email Address
+                    </label>
+
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="Enter your email address"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="department">
+                        Department
+                    </label>
+
+                    <select
+                        id="department"
+                        name="department"
+                        required
+                    >
+
+                        <option value="">
+                            Select Department
+                        </option>
+
+                        <option value="ICT">
+                            ICT Department
+                        </option>
+
+                        <option value="Emergency">
+                            Emergency Department
+                        </option>
+
+                        <option value="Laboratory">
+                            Laboratory
+                        </option>
+
+                        <option value="Radiology">
+                            Radiology
+                        </option>
+
+                        <option value="Billing">
+                            Billing
+                        </option>
+
+                        <option value="Pharmacy">
+                            Pharmacy
+                        </option>
+
+                        <option value="Other">
+                            Other
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+                <div class="form-group">
+
+                    <label for="message">
+                        Message
+                    </label>
+
+                    <textarea
+                        id="message"
+                        name="message"
+                        rows="6"
+                        placeholder="Type your message here..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="submit-button"
+                >
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            © 2026 Saint Dominic General Hospital, Inc.
+        </p>
+
+        <p>
+            ICT Department
+        </p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

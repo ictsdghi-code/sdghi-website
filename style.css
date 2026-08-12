@@ -1,0 +1,440 @@
+/* ==============================
+   GENERAL
+================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f7f3f9;
+    color: #333;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+/* ==============================
+   HEADER
+================================= */
+
+.header {
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding: 20px;
+    text-align: center;
+}
+
+.hospital-logo {
+    width: 150px;
+    height: auto;
+}
+
+.header-text h1 {
+    margin: 0;
+    color: #742080;
+    font-size: 32px;
+}
+
+.header-text p {
+    margin: 8px 0;
+    color: #742080;
+    font-size: 18px;
+}
+
+.header-text em {
+    color: #742080;
+    font-size: 17px;
+}
+
+
+/* ==============================
+   NAVIGATION
+================================= */
+
+.navbar {
+    background: #742080;
+    width: 100%;
+}
+
+.nav-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.nav-container a {
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-container a:hover {
+    background: #5c1767;
+}
+
+
+/* ==============================
+   HERO
+================================= */
+
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: #eee0f2;
+}
+
+.hero h2 {
+    color: #742080;
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+
+.hero button {
+    background: #742080;
+    color: white;
+    border: none;
+    padding: 12px 28px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #5c1767;
+}
+
+
+/* ==============================
+   SECTIONS
+================================= */
+
+.section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    color: #742080;
+    font-size: 30px;
+    margin-bottom: 25px;
+}
+
+.section p {
+    line-height: 1.7;
+}
+
+
+/* ==============================
+   SERVICES
+================================= */
+
+.services-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+}
+
+.service-card h3 {
+    color: #742080;
+    margin-bottom: 10px;
+}
+
+
+/* ==============================
+   FOOTER
+================================= */
+
+footer {
+    background: #742080;
+    color: white;
+    text-align: center;
+    padding: 25px 15px;
+}
+
+
+/* ==============================
+   TABLET
+================================= */
+
+@media (max-width: 900px) {
+
+    .header {
+        gap: 15px;
+    }
+
+    .hospital-logo {
+        width: 120px;
+    }
+
+    .header-text h1 {
+        font-size: 26px;
+    }
+
+    .header-text p {
+        font-size: 16px;
+    }
+
+    .header-text em {
+        font-size: 15px;
+    }
+
+    .services-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+
+/* ==============================
+   MOBILE PHONE
+================================= */
+
+@media (max-width: 600px) {
+
+    /* Header */
+
+    .header {
+        flex-direction: column;
+        padding: 20px 10px;
+        gap: 8px;
+    }
+
+    .hospital-logo {
+        width: 110px;
+    }
+
+    .header-text h1 {
+        font-size: 22px;
+        line-height: 1.3;
+    }
+
+    .header-text p {
+        font-size: 14px;
+        margin: 6px 0;
+    }
+
+    .header-text em {
+        font-size: 13px;
+    }
+
+
+    /* Navigation */
+
+    .nav-container {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-container a {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+
+    /* Hero */
+
+    .hero {
+        padding: 55px 15px;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+        line-height: 1.3;
+    }
+
+    .hero p {
+        font-size: 16px;
+        line-height: 1.6;
+    }
+
+    .hero button {
+        width: 80%;
+        max-width: 250px;
+        padding: 13px;
+    }
+
+
+    /* Sections */
+
+    .section {
+        padding: 45px 15px;
+    }
+
+    .section h2 {
+        font-size: 26px;
+    }
+
+
+    /* Services */
+
+    .services-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .service-card {
+        padding: 25px 15px;
+    }
+
+
+    /* Footer */
+
+    footer {
+        font-size: 14px;
+    }
+
+}
+
+/* ==============================
+   CONTACT
+================================= */
+
+.contact-section {
+    background: #f3e8f6;
+    padding: 70px 20px;
+}
+
+.contact-container {
+    max-width: 1100px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    color: #742080;
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.contact-info p {
+    line-height: 1.7;
+}
+
+.contact-details {
+    margin-top: 30px;
+}
+
+.contact-details p {
+    margin-bottom: 20px;
+}
+
+
+/* FORM */
+
+.contact-form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #742080;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    font-size: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #742080;
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.submit-button {
+    width: 100%;
+    background: #742080;
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-button:hover {
+    background: #5c1767;
+}
+
+
+/* CONTACT MOBILE */
+
+@media (max-width: 768px) {
+
+    .contact-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-section {
+        padding: 50px 15px;
+    }
+
+    .contact-form {
+        padding: 20px;
+    }
+
+}
